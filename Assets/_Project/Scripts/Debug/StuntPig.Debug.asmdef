@@ -1,0 +1,16 @@
+{
+    "name": "StuntPig.Debug",
+    "rootNamespace": "StuntPig.Debug",
+    "references": [
+        "StuntPig.Core"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
